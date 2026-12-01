@@ -1,0 +1,30 @@
+{
+  "name": "mortix_code",
+  "version": "0.1.0",
+  "description": "Local TypeScript coding agent with a terminal REPL, web dashboard, tool loop, and multi-provider LLM failover.",
+  "type": "module",
+  "bin": {
+    "mortix": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node dist/index.js",
+    "watch": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "openai": "^4.86.1",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

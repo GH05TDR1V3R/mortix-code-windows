@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img">
+  <title>Mortix Code Windows edition request flow</title>
+  <rect width="1400" height="700" fill="#05080e"/>
+  <text x="70" y="64" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#00d4ff">How a task runs</text>
+  <text x="70" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16" fill="#b8c4d4">Mortix Code Windows edition — from prompt to tools and a model response</text>
+  <rect x="50" y="150" width="240" height="120" rx="16" fill="#0c1620" stroke="#00d4ff"/>
+  <text x="70" y="200" fill="#00d4ff" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">1</text>
+  <text x="70" y="228" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">You send a task</text>
+  <text x="70" y="252" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">CLI or dashboard :3333</text>
+  <rect x="330" y="150" width="240" height="120" rx="16" fill="#0c1620" stroke="#00d4ff"/>
+  <text x="350" y="200" fill="#00d4ff" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">2</text>
+  <text x="350" y="228" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Skills attach</text>
+  <text x="350" y="252" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Matching SKILL.md context</text>
+  <rect x="610" y="150" width="240" height="120" rx="16" fill="#0c1620" stroke="#00d4ff"/>
+  <text x="630" y="200" fill="#00d4ff" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">3</text>
+  <text x="630" y="228" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Agent loop</text>
+  <text x="630" y="252" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Plan, call tools, verify</text>
+  <rect x="890" y="150" width="240" height="120" rx="16" fill="#0c1620" stroke="#f0c14b"/>
+  <text x="910" y="200" fill="#f0c14b" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">4</text>
+  <text x="910" y="228" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Provider router</text>
+  <text x="910" y="252" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Chosen model, then failover</text>
+  <rect x="1170" y="150" width="180" height="120" rx="16" fill="#0c1620" stroke="#7cffb0"/>
+  <text x="1190" y="200" fill="#7cffb0" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">5</text>
+  <text x="1190" y="228" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Answer</text>
+  <text x="1190" y="252" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">CLI and live UI</text>
+  <rect x="50" y="320" width="1300" height="300" rx="18" fill="#0c1620" stroke="#3a4a5c"/>
+  <text x="74" y="360" fill="#b8c4d4" font-size="15" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Guards for a public copy</text>
+  <text x="74" y="400" fill="#ffffff" font-size="16" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">API keys and tokens are read only from .env or the process environment. None are shipped in the repository.</text>
+  <text x="74" y="440" fill="#ffffff" font-size="16" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">The dashboard is unauthenticated and binds 0.0.0.0. Prefer http://127.0.0.1:3333 and do not expose the port.</text>
+  <text x="74" y="480" fill="#ffffff" font-size="16" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Security skills and the REA tools are only for work you are authorized to perform on systems you may test.</text>
+  <text x="74" y="520" fill="#ffffff" font-size="16" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Config paths are relative to the project, the current directory, or your user config folder.</text>
+  <text x="74" y="560" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Workspace files, uploads and logs stay on disk and are gitignored.</text>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img">
+  <title>Mortix Code Windows edition architecture</title>
+  <rect width="1400" height="900" fill="#05080e"/>
+  <text x="70" y="64" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#00d4ff">MORTIX CODE</text>
+  <text x="70" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16" fill="#b8c4d4">Windows edition — terminal agent, web dashboard, tool loop and provider failover</text>
+  <rect x="50" y="130" width="640" height="200" rx="18" fill="#0c1620" stroke="#00d4ff"/>
+  <text x="74" y="168" fill="#00d4ff" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">INTERFACES</text>
+  <text x="74" y="206" fill="#ffffff" font-size="20" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">CLI REPL  ·  src/index.ts</text>
+  <text x="74" y="236" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Interactive prompt or a one-shot task argument</text>
+  <text x="74" y="280" fill="#ffffff" font-size="20" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Web dashboard  ·  src/web/server.ts  ·  port 3333</text>
+  <text x="74" y="310" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Chat, model picker, file drop, live tool traces. Binds 0.0.0.0; use http://127.0.0.1:3333</text>
+  <rect x="710" y="130" width="640" height="200" rx="18" fill="#0c1620" stroke="#7cffb0"/>
+  <text x="734" y="168" fill="#7cffb0" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">AGENT LOOP</text>
+  <text x="734" y="210" fill="#ffffff" font-size="18" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">src/agent/loop.ts</text>
+  <text x="734" y="244" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">System prompt  ·  skill injection  ·  tool calls  ·  verification</text>
+  <text x="734" y="276" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Skills loaded from skills/*/SKILL.md by src/skills/skill-manager.ts</text>
+  <text x="734" y="308" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">19 security and quality skills, for authorized work only</text>
+  <rect x="50" y="350" width="1300" height="230" rx="18" fill="#0c1620" stroke="#f0c14b"/>
+  <text x="74" y="388" fill="#f0c14b" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">TOOLS</text>
+  <rect x="74" y="410" width="240" height="140" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="90" y="448" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Files</text>
+  <text x="90" y="476" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">read, write, edit, list</text>
+  <rect x="330" y="410" width="240" height="140" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="346" y="448" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Shell</text>
+  <text x="346" y="476" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">run_command (bash / PowerShell)</text>
+  <rect x="586" y="410" width="240" height="140" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="602" y="448" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">REA</text>
+  <text x="602" y="476" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">analyze, decompile, inspect,</text>
+  <text x="602" y="498" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">search, CLI passthrough</text>
+  <rect x="842" y="410" width="240" height="140" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="858" y="448" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Media</text>
+  <text x="858" y="476" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">image, music, speech</text>
+  <rect x="1098" y="410" width="228" height="140" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="1114" y="448" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Web</text>
+  <text x="1114" y="476" fill="#9fb0c3" font-size="13" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">search, fetch, weather</text>
+  <rect x="50" y="600" width="1300" height="230" rx="18" fill="#0c1620" stroke="#c9a0ff"/>
+  <text x="74" y="638" fill="#c9a0ff" font-size="13" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">PROVIDER ROUTER  ·  src/llm/provider-router.ts</text>
+  <text x="74" y="668" fill="#9fb0c3" font-size="14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Local Ollama is always registered with the conventional local placeholder key, not a cloud credential. Cloud keys come only from environment variables.</text>
+  <rect x="74" y="690" width="236" height="110" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="90" y="738" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Ollama</text>
+  <rect x="326" y="690" width="236" height="110" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="342" y="738" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">OpenRouter</text>
+  <rect x="578" y="690" width="236" height="110" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="594" y="738" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Groq</text>
+  <rect x="830" y="690" width="236" height="110" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="846" y="738" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">SambaNova</text>
+  <rect x="1082" y="690" width="244" height="110" rx="12" fill="#101820" stroke="#3a4a5c"/>
+  <text x="1098" y="738" fill="#ffffff" font-size="16" font-weight="700" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">Hugging Face</text>
+</svg>
